@@ -10,7 +10,6 @@ there, so there is **nothing to install locally besides VSCode and an SSH client
 - Download VS Code from https://code.visualstudio.com/
 - Install the following plugins:
     - Remote - SSH - https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh
-    - Live Share - https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare
     - YAML - https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml
     - Kubernetes - https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools
 - Make sure you have an OpenSSH client on your `PATH` (`ssh -V`)
